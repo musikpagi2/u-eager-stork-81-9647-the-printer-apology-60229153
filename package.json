@@ -1,0 +1,1 @@
+{"description":"The Printer Apology — a one-line apology from an office printer, written to /output/entry.txt","engines":{"node":">=22.6"},"license":"MIT","name":"the-printer-apology","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
