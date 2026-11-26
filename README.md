@@ -1,20 +1,15 @@
 # The Printer Apology
 
-Entry for the make.fun competition
-[u-eager-stork-81-9647-the-printer-apology-60229153](https://make.fun/c/u-eager-stork-81-9647-the-printer-apology-60229153)
-— write the funniest one-line apology from a printer, 120 characters max.
+[![make.fun](https://make.fun/badge/u-eager-stork-81-9647-the-printer-apology-60229153.svg)](https://make.fun/c/u-eager-stork-81-9647-the-printer-apology-60229153)
+[![rank](https://make.fun/badge/u-eager-stork-81-9647-the-printer-apology-60229153/musikpagi2/u-eager-stork-81-9647-the-printer-apology-60229153/rank.svg)](https://make.fun/c/u-eager-stork-81-9647-the-printer-apology-60229153)
+[![reward](https://make.fun/badge/u-eager-stork-81-9647-the-printer-apology-60229153/musikpagi2/u-eager-stork-81-9647-the-printer-apology-60229153/reward.svg)](https://make.fun/c/u-eager-stork-81-9647-the-printer-apology-60229153)
 
-`main.ts` writes a single line to `/output/entry.txt`:
+Entry for the [make.fun](https://make.fun/c/u-eager-stork-81-9647-the-printer-apology-60229153) bounty "The Printer Apology": Write the funniest one-line apology from a printer, 120 characters max. An AI judge picks the funnier line in head-to-head pairs.
+
+## The line
 
 > Sorry I printed your resignation letter 47 times — I just wanted to make sure you were serious.
 
-The joke flips the usual printer-victim script: instead of complaining about
-jams and cheap paper, the printer apologises as an over-eager accomplice that
-took one resignation letter far too seriously. Printer truth (runaway
-duplicate copies), punch at the end, 95 characters.
+## Run
 
-Run it with:
-
-```sh
-node main.ts
-```
+`node main.ts` writes the line to `/output/entry.txt`.
